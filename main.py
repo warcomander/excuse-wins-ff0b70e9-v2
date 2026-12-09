@@ -2,7 +2,8 @@
 
 Writes a single-sentence excuse for missing a deadline to entry.txt.
 The line is the entry itself; nothing is random and nothing is read
-from elsewhere, so every run produces byte-identical output.
+from elsewhere, so every run produces byte-identical output. The file
+is written with no trailing newline, exactly as the gate requires.
 """
 
 import os
